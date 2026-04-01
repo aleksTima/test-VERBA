@@ -1,0 +1,6 @@
+﻿httpx==0.28.1
+loguru==0.7.3
+pydantic==2.12.5
+requests==2.32.5
+seleniumbase==4.47.1
+xlsxwriter==3.2.9
